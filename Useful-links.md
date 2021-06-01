@@ -24,8 +24,8 @@ If you want to learn about state of the art methods in particular tasks, check:
 * [Browse state-of-the-art](https://paperswithcode.com/sota)
 
 Also, if you want to be up-to-date with the newest deep learning ideas and achievements, track posts on platforms like:
-* [reddit.com/r/machinelearning](reddit.com/r/machinelearning)
-* [kaggle.com](kaggle.com)
+* [reddit.com/r/machinelearning](https://www.reddit.com/r/machinelearning)
+* [kaggle.com](https://www.kaggle.com/)
 
 # Technological stack
 
